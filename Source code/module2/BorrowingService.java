@@ -58,11 +58,13 @@ public class BorrowingService {
             System.out.println("Invalid request: user ID and ISBN are required.");
             return;
         }
+         Book book = bookManager.findByIsbn(isbn);
         //check whether the book exist
         if (bookManager.findByIsbn(isbn) == null) {
             System.out.println("Book not found: " + isbn);
             return;
         }
+        registerBook(book);
 
         //add request to Queue
         queue.enqueue(new BorrowRequest(userId, isbn));
