@@ -100,7 +100,6 @@ public class Main {
 
         System.out.println("\n0. Exit");
 
-        System.out.println("========================================");
     }
 
     private static void addBook() {
