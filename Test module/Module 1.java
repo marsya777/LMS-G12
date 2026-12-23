@@ -24,7 +24,7 @@ public class Module1Test {
     };
 
     public static void main(String[] args) {
-        System.out.println("===== Member 1 tests: Book Management =====\n");
+        System.out.println("===== Module 1 tests: Book Management =====\n");
 
         // ---------- Normal ----------
         BookManager one = new BookManager();
